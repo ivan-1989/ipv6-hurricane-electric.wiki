@@ -8,13 +8,15 @@ IPv6 uses a 128-bit address, theoretically allowing 2128, or approximately 3.4×
                unicast address is delivered to the interface identified
                by that address.
                
-   Anycast:   An identifier for a set of interfaces (typically
+   #### Anycast:
+   An identifier for a set of interfaces (typically
                belonging to different nodes).  A packet sent to an
                anycast address is delivered to one of the interfaces
                identified by that address (the "nearest" one, according
                to the routing protocols' measure of distance).
                
-   Multicast: An identifier for a set of interfaces (typically
+   #### Multicast:
+   An identifier for a set of interfaces (typically
                belonging to different nodes).  A packet sent to a
                multicast address is delivered to all interfaces
                identified by that address.
