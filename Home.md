@@ -21,7 +21,7 @@ IPv6 uses a 128-bit address, theoretically allowing 2128, or approximately 3.4×
                multicast address is delivered to all interfaces
                identified by that address.
                           
-There are no broadcast addresses in IPv6, their function being
+**There are no broadcast addresses in IPv6**, their function being
 superseded by multicast addresses.          
                
 #### link local address
